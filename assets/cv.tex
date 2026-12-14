@@ -4,6 +4,8 @@
 \usepackage{pifont}
 \usepackage[utf8]{inputenc}
 \usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, itemsep=3pt, topsep=0pt, partopsep=0pt, parsep=0pt}
+\setlist[enumerate]{leftmargin=*, itemsep=1.5pt, topsep=0pt, partopsep=0pt, parsep=0pt}
 \usepackage{times}
 \usepackage{amssymb}
 \usepackage{amsmath}
@@ -19,6 +21,7 @@
 \makeatletter
 \newcommand*{\twodigits}[1]{\two@digits{\value{#1}}}
 \AddEnumerateCounter{\twodigits}{\twodigits}{00}
+\@clubpenalty=10000
 \makeatother
 \newcommand{\email}[1]{\href{mailto:#1}{\tt #1}}
 \newcommand{\publinks}[1]{\reversemarginpar\marginpar{\llap{\small\ignorespaces#1\unskip}}}
@@ -30,6 +33,9 @@
 %\evensidemargin -.5in
 %\textwidth=6.0in
 \textheight=9.0in
+\sectionskip=3.3ex plus 0.5ex minus -.2ex
+\clubpenalty=10000
+\widowpenalty=10000
 %\itemsep=0in
 %\parsep=0in
 \usepackage{fancyhdr}
@@ -82,30 +88,30 @@ United States             & Website: {\small\href{https://cdluminate.github.io/}
 \begin{itemize}[leftmargin=*]
     \item \includegraphics[height=1.2\fontcharht\font`\B]{amazon.png}
         Amazon.com Services LLC, Alexa AI\hfill Bellevue, WA 98004\\
-        Applied Scientist (LLM Memory \& Personalization)\hfill 08/2026 - Current
+        Applied Scientist (LLM Memory \& Personalization)\hfill 08/2026 -- Current
     \item \includegraphics[height=1.2\fontcharht\font`\B]{amazon.png}
         Amazon.com Services LLC, Ring AI\hfill Bellevue, WA 98004\\
-        Applied Scientist (Vision Language Model)\hfill 01/2026 - 08/2026
+        Applied Scientist (Vision Language Model)\hfill 01/2026 -- 08/2026
         %\textcolor{gray}{\footnotesize\it \qquad Worked-on: Video Understanding, VLM Evaluation Metric}
     \item \includegraphics[height=1.2\fontcharht\font`\B]{g.png}
         Google Research, Computational Imaging Team\hfill Mountain View, CA 94043\\
-        Student Researcher (Low-level Computer Vision) \hfill 05/2024 - 10/2025
+        Student Researcher (Low-level Computer Vision) \hfill 05/2024 -- 10/2025
         %\textcolor{gray}{\footnotesize\it \qquad Worked-on: Image Restoration, Face Restoration, and Infinite Image Zoom}\\
         %\textcolor{gray}{\footnotesize\it \qquad Mentor: Hossein Talebi, Keren Ye, Mauricio Delbracio, Peyman Milanfar}
     \item \includegraphics[height=1.2\fontcharht\font`\B]{msft.png}
         Microsoft Research, Applied Sciences Group\hfill Redmond, WA 98052\\
-        Research Intern (Generative Model)\hfill 05/2023 - 08/2023
+        Research Intern (Generative Model)\hfill 05/2023 -- 08/2023
         %\textcolor{gray}{\footnotesize\it \qquad Worked-on: Image Generation Enhanced with LLM}\\
         %\textcolor{gray}{\footnotesize\it \qquad Mentor: Kazuhito Koishida, Saeed Amizadeh}
     \item \includegraphics[height=1.2\fontcharht\font`\B]{wormpex.pdf}
         Wormpex AI Research LLC \hfill Bellevue, WA 98004\\
-        Research Intern (Computer Vision) \hfill 05/2022 - 08/2022
+        Research Intern (Computer Vision) \hfill 05/2022 -- 08/2022
         %\textcolor{gray}{\footnotesize\it \qquad Mentor: Haoxiang Li, Yiding Yang, Gang Hua} \\
         %\textcolor{gray}{\footnotesize\it \qquad Worked-on: Re-biasable Object Detection}
     \item \includegraphics[height=1.2\fontcharht\font`\B]{xjtu.jpeg}
         Xi'an Jiaotong University \hfill Xi'an, Shaanxi 710049\\
         Institute of Artificial Intelligence and Robotics (IAIR) \\
-        Research Assistant (Computer Vision) \hfill 07/2020 - 06/2021
+        Research Assistant (Computer Vision) \hfill 07/2020 -- 06/2021
         %\textcolor{gray}{\footnotesize\it \qquad Worked-on: Adversarial Ranking Attack and Defense}\\
         %\textcolor{gray}{\footnotesize\it \qquad Supervisor: Le Wang, Sanping Zhou}
 \end{itemize}
@@ -116,7 +122,7 @@ United States             & Website: {\small\href{https://cdluminate.github.io/}
 \item \includegraphics[height=1.2\fontcharht\font`\B]{jhu.png}
     Johns Hopkins University \hfill Baltimore, MD, USA 21218\\
     Dept. Electrical and Computer Engineering, Whiting School of Engineering\\
-    \textit{Ph.D.} Electrical and Electronics Engineering \hfill 08/2021 - 12/2025\\
+    \textit{Ph.D.} Electrical and Electronics Engineering \hfill 08/2021 -- 12/2025\\
 %    \textit{Dissertation:} Expecting the Unexpected in Computer Vision Applications\\
 %\reversemarginpar\marginpar{\hspace{-9.5em}
 %\href{https://jscholarship.library.jhu.edu/items/4a1a1251-f9de-4938-924d-c89ce9c23e62}{[PDF]}
@@ -124,12 +130,12 @@ United States             & Website: {\small\href{https://cdluminate.github.io/}
     \textcolor{gray}{\small\it Advisor: Vishal M. Patel}
 \item \includegraphics[height=1.2\fontcharht\font`\B]{xdu.jpg}
     Xidian University \hfill Xi'an, Shaanxi, China 710071\\
-    \textit{M.Eng.} Pattern Recognition and Intelligent Systems. July, 2020 \hfill 09/2017 - 06/2020\\
+    \textit{M.Eng.} Pattern Recognition and Intelligent Systems. July, 2020 \hfill 09/2017 -- 06/2020\\
 %    \textit{Thesis:} Coherent Visual-Semantic Embedding for Cross-Modal Retrieval\\
     \textcolor{gray}{\small\it Advisor: Zhenxing Niu}
 \item \includegraphics[height=1.2\fontcharht\font`\B]{xdu.jpg}
     Xidian University \hfill Xi'an, Shaanxi, China 710126\\
-    \textit{B.Eng.} Electromagnetic Field and Wireless Technology. July, 2017 \hfill 09/2013 - 07/2017
+    \textit{B.Eng.} Electromagnetic Field and Wireless Technology. July, 2017 \hfill 09/2013 -- 07/2017
     %\textcolor{gray}{\small\it Advisor: Zhenxing Niu}
 \end{itemize}
 
@@ -217,7 +223,7 @@ United States             & Website: {\small\href{https://cdluminate.github.io/}
 
 {\sc Journal Articles:} \hfill(2 TPAMI, 2 TMLR, 1 TMM)
 
-\begin{enumerate}[noitemsep, leftmargin=*, label={[J\twodigits*]}, ref={[J\twodigits*]}]
+\begin{enumerate}[label={[J\twodigits*]}, ref={[J\twodigits*]}]
 
 \item \label{pub:refface}\underline{Mo Zhou}, Keren Ye, Viraj Shah, Kangfu Mei, Mauricio Delbracio,
 \publinks{
@@ -270,7 +276,7 @@ IEEE Transactions on Multimedia (TMM), 2021.
     {\sc Conference Papers:}\hfill
     (3 CVPR, 3 ICCV, 1 ECCV, 1 NeurIPS, 1 ICLR, 1 AAAI)
 
-\begin{enumerate}[noitemsep, leftmargin=*, label={[C\twodigits*]}, ref={[C\twodigits*]}]
+\begin{enumerate}[label={[C\twodigits*]}, ref={[C\twodigits*]}]
 
 \item Mucong Ding, Bang An, Tahseen Rabbani, Chenghao Deng, Anirudh Satheesh,
 \publinks{
@@ -280,7 +286,7 @@ IEEE Transactions on Multimedia (TMM), 2021.
         Aakriti Agrawal, Xuandong Zhao, \underline{Mo Zhou}, Mary-Anne Hartley,
         Lei Li, Yu-Xiang Wang, Vishal M. Patel, Soheil Feizi, Tom Goldstein,
         Furong Huang,
-\textit{``A Technical Report on ``Erasing the Invisible'': The 2024 NeurIPS Competition on Stress Testing Image Watermarks''}
+\textit{``A Technical Report on ``Erasing the Invisible'': The 2024 NeurIPS Competition on Stress Testing Image Watermarks,''}
 in NeurIPS 2025 Datasets and Benchmarks Track, 2025.
 
 \item \label{pub:unires}\underline{Mo Zhou}, Keren Ye, Mauricio Delbracio, Peyman Milanfar,
@@ -343,8 +349,8 @@ in Proc. IEEE International Conf. on Computer Vision (ICCV), 2021.
 \href{https://github.com/shuaishiliu/SGCN}{\faGithub}
 }
 Chengjiang Long, Sanping Zhou, \underline{Mo Zhou}, Zhenxing Niu, Gang Hua,
-\textit{``SGCN: Sparse Graph Convolution for Pedestrian Trajectory Prediction'',}
-In Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2021.
+\textit{``SGCN: Sparse Graph Convolution for Pedestrian Trajectory Prediction,''}
+in Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2021.
 
 \item \label{pub:advrank}\underline{Mo Zhou},
 \publinks{
@@ -379,7 +385,7 @@ in Proc. IEEE International Conf. on Computer Vision (ICCV), 2017.
 \href{https://openaccess.thecvf.com/content_cvpr_2016/html/Niu_Ordinal_Regression_With_CVPR_2016_paper.html}{\faFilePdf}
 \href{https://afad-dataset.github.io/}{\faDatabase}
 }
-\underline{Mo Zhou}, Le Wang, Xinbo Gao, Gang Hua.
+\underline{Mo Zhou}, Le Wang, Xinbo Gao, Gang Hua,
 \textit{``Ordinal Regression with Multiple Output CNN for Age Estimation,''}
 in Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2016.
 
@@ -387,25 +393,33 @@ in Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2016.
 
     {\sc Preprint / Under-Review Papers:}
 
-\begin{enumerate}[noitemsep, leftmargin=*, label={[X\twodigits*]}]
+\begin{enumerate}[label={[X\twodigits*]}]
 
 %\item \underline{Mo Zhou}, Vishal M. Patel,
 %\textit{``(double-blind submission),''}
 %2025, Under Review.
+
+\item Shehreen Azad, \underline{Mo Zhou}, Shan Lu, Wei Wang, Noranart Vesdapunt,
+\publinks{
+\href{https://arxiv.org/abs/2612.02863}{\iconarxiv}
+}
+Sowndarya Sundar, Jim Thomas, Kah Kuen Fu,
+\textit{``Remembering What Matters: Balanced Memory for Ultra-Long Streaming Videos,''}
+arXiv:2612.02863, 2026.
 
 \item Yu Zeng$^*$, \underline{Mo Zhou}$^*$, Yuan Xue, Vishal M. Patel,
 \publinks{
 \href{https://arxiv.org/abs/2305.16310}{\iconarxiv}
 \href{https://github.com/zengxianyu/genwm}{\faGithub}
 }
-\textit{``Securing Deep Generative Models with Universal Adversarial Signature,''},
-2023, Under Review.
+\textit{``Securing Deep Generative Models with Universal Adversarial Signature,''}
+arXiv:2305.16310, 2023.
 
 \end{enumerate}
 
 \section{\sc Patents}
 
-\begin{enumerate}[noitemsep, leftmargin=*, label={[P\twodigits*]}]
+\begin{enumerate}[label={[P\twodigits*]}]
 
 \item Hossein Talebi, Peyman Milanfar, Mauricio Delbracio, Kangfu Mei, Viraj Jayminkumar Shah, \underline{Mo Zhou}, Keren Ye,
     ``Performing Face Image Restoration Tasks Using Denoising Neural Networks''.
@@ -475,8 +489,8 @@ in Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2016.
 %        \item[$\circ$] Contributor of \href{https://deepdive.opensource.org/report/}{``Deep Dive: AI''}, Open Source Initiative
 %            \hfill 2022
         \item[$\circ$] Google Summer of Code (GSoC) as Mentor w/ Debian Project \hfill 2025\\
-            Project: \href{https://summerofcode.withgoogle.com/programs/2025/projects/Ui7418HU}
-            {\textit{Packaging LLM Inference Libraries}} (Student: Kohei Sendai)
+            {\small Project: \href{https://summerofcode.withgoogle.com/programs/2025/projects/Ui7418HU}
+            {\textit{Packaging LLM Inference Libraries}} (Student: Kohei Sendai)}
         \item[$\circ$] Open Source Promotion Plan (OSPP) w/ Tsinghua University TUNA Association \hfill 2020\\
             {\small Project: \textit{Integrating Data Science Software into Debian} \href{https://isrc.iscas.ac.cn/summer2020/#/announcement}{(Best Quality Award)}}
         \item[$\circ$] Google Summer of Code (GSoC) as Student w/ Debian Project \hfill 2020\\
