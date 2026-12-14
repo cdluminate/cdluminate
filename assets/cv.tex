@@ -12,6 +12,7 @@
 \usepackage{graphicx}
 \usepackage{marginnote}
 \usepackage{fontawesome5}
+\usepackage{simpleicons}
 \usepackage[colorlinks=true,urlcolor=WildStrawberry]{hyperref}
 
 % new commands
@@ -20,6 +21,9 @@
 \AddEnumerateCounter{\twodigits}{\twodigits}{00}
 \makeatother
 \newcommand{\email}[1]{\href{mailto:#1}{\tt #1}}
+\newcommand{\publinks}[1]{\reversemarginpar\marginpar{\llap{\small\ignorespaces#1\unskip}}}
+\newcommand{\iconarxiv}{\raisebox{-0.12em}{\simpleicon{arxiv}}}
+\newcommand{\iconlink}{{\fontsize{7}{8}\selectfont\faLink}}
 
 %\topmargin .5in
 %\oddsidemargin -.5in
@@ -216,35 +220,35 @@ United States             & Website: {\small\href{https://cdluminate.github.io/}
 \begin{enumerate}[noitemsep, leftmargin=*, label={[J\twodigits*]}, ref={[J\twodigits*]}]
 
 \item \label{pub:refface}\underline{Mo Zhou}, Keren Ye, Viraj Shah, Kangfu Mei, Mauricio Delbracio,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openreview.net/forum?id=g9YzUDnUUS}{[OpenReview]}
-\href{https://arxiv.org/abs/2505.21905}{[arXiv]}
+\publinks{
+\href{https://openreview.net/forum?id=g9YzUDnUUS}{\faFilePdf}
+\href{https://arxiv.org/abs/2505.21905}{\iconarxiv}
 }
 Peyman Milanfar, Vishal M. Patel, Hossein Talebi,
 \textit{``Reference-Guided Identity Preserving Face Restoration,''}
 Transactions on Machine Learning Research (TMLR), 2026.
 
 \item \label{pub:rebiasdet}\underline{Mo Zhou}, Yiding Yang, Haoxiang Li, Vishal M. Patel, Gang Hua,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://ieeexplore.ieee.org/document/11410103}{[PDF]}
-\href{https://arxiv.org/abs/2402.17207}{[arXiv]}
+\publinks{
+\href{https://ieeexplore.ieee.org/document/11410103}{\faFilePdf}
+\href{https://arxiv.org/abs/2402.17207}{\iconarxiv}
 }
 \textit{``Deployment Prior Injection for Run-time Re-biasable Object Detection,''}
 IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026.
 \texttt{\small DOI: 10.1109/TPAMI.2026.3667914}
 
 \item Yatong Bai, \underline{Mo Zhou}, Vishal M. Patel, Somayeh Sojoudi,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openreview.net/forum?id=pyD6cujUmL}{[OpenReview]}
-\href{https://arxiv.org/abs/2402.02263}{[arXiv]}
+\publinks{
+\href{https://openreview.net/forum?id=pyD6cujUmL}{\faFilePdf}
+\href{https://arxiv.org/abs/2402.02263}{\iconarxiv}
 }
 \textit{``MixedNUTS: Training-Free Accuracy-Robustness Balance via Nonlinearly Mixed Classifiers,''}
 Transactions on Machine Learning Research (TMLR), 2024.
 
 \item \label{pub:robrank}\underline{Mo Zhou},
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://ieeexplore.ieee.org/document/10433769}{[PDF]}
-\href{https://arxiv.org/abs/2106.03614}{[arXiv]}
+\publinks{
+\href{https://ieeexplore.ieee.org/document/10433769}{\faFilePdf}
+\href{https://arxiv.org/abs/2106.03614}{\iconarxiv}
 \href{https://cdluminate.github.io/robrank/}{\faGithub}
 }
 Le Wang, Zhenxing Niu, Qilin Zhang, Nanning Zheng, Gang Hua,
@@ -253,8 +257,8 @@ IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2024.
 \texttt{\small DOI: 10.1109/TPAMI.2024.3365699}
 
 \item Le Wang, \underline{Mo Zhou},
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://ieeexplore.ieee.org/document/9665378}{[PDF]}
+\publinks{
+\href{https://ieeexplore.ieee.org/document/9665378}{\faFilePdf}
 }
 Zhenxing Niu, Qilin Zhang, Nanning Zheng,
 \textit{``Adaptive Ladder Loss for Learning Coherent Visual-Semantic Embedding,''}
@@ -269,8 +273,8 @@ IEEE Transactions on Multimedia (TMM), 2021.
 \begin{enumerate}[noitemsep, leftmargin=*, label={[C\twodigits*]}, ref={[C\twodigits*]}]
 
 \item Mucong Ding, Bang An, Tahseen Rabbani, Chenghao Deng, Anirudh Satheesh,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/15389039ccef67b6bed9b2df8414400f-Abstract-Datasets_and_Benchmarks_Track.html}{[PDF]}
+\publinks{
+\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/15389039ccef67b6bed9b2df8414400f-Abstract-Datasets_and_Benchmarks_Track.html}{\faFilePdf}
 }
         Souradip Chakraborty, Mehrdad Saberi, Yuxin Wen, Kyle Rui Sang,
         Aakriti Agrawal, Xuandong Zhao, \underline{Mo Zhou}, Mary-Anne Hartley,
@@ -280,52 +284,52 @@ IEEE Transactions on Multimedia (TMM), 2021.
 in NeurIPS 2025 Datasets and Benchmarks Track, 2025.
 
 \item \label{pub:unires}\underline{Mo Zhou}, Keren Ye, Mauricio Delbracio, Peyman Milanfar,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_UniRes_Universal_Image_Restoration_for_Complex_Degradations_ICCV_2025_paper.html}{[PDF]}
-\href{https://arxiv.org/abs/2506.05599}{[arXiv]}
+\publinks{
+\href{https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_UniRes_Universal_Image_Restoration_for_Complex_Degradations_ICCV_2025_paper.html}{\faFilePdf}
+\href{https://arxiv.org/abs/2506.05599}{\iconarxiv}
 }
 Vishal M. Patel, Hossein Talebi,
 \textit{``UniRes: Universal Image Restoration for Complex Degradations,''}
 in Proc. IEEE International Conf. on Computer Vision (ICCV), 2025. 
 
 \item Kangfu Mei, \underline{Mo Zhou}, Vishal M. Patel,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openreview.net/forum?id=w6YS9A78fq}{[PDF]}
-\href{https://arxiv.org/abs/2305.14674}{[arXiv]}
+\publinks{
+\href{https://openreview.net/forum?id=w6YS9A78fq}{\faFilePdf}
+\href{https://arxiv.org/abs/2305.14674}{\iconarxiv}
 }
 \textit{``Field-DiT: Diffusion Transformer on Unified Video, 3D, and Game Field Generation,''}
 in Proc. International Conference on Learning Representations (ICLR), 2025.
 
 \item \label{pub:advtrace}\underline{Mo Zhou}, Vishal M. Patel,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://doi.org/10.1007/978-3-031-78122-3_6}{[PDF]}
-\href{https://arxiv.org/abs/2205.09586}{[arXiv]}
+\publinks{
+\href{https://doi.org/10.1007/978-3-031-78122-3_6}{\faFilePdf}
+\href{https://arxiv.org/abs/2205.09586}{\iconarxiv}
 \href{https://github.com/cdluminate/advtrace}{\faGithub}
 }
 \textit{``On Trace of PGD-Like Adversarial Attacks,''}
 in Proc. International Conference on Pattern Recognition (ICPR), 2024.
 
 \item Yiqun Mei, Pengfei Guo, \underline{Mo Zhou}, Vishal M. Patel,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openreview.net/forum?id=wfel7CjOYk}{[PDF]}
+\publinks{
+\href{https://openreview.net/forum?id=wfel7CjOYk}{\faFilePdf}
 \href{https://github.com/HarukiYqM/All-In-One-Neural-Composition}{\faGithub}
 }
 \textit{``Resource-Adaptive Federated Learning with All-In-One Neural Composition,''}
 Advances in Neural Information Processing Systems (NeurIPS), 2022.
 
 \item \label{pub:robdml}\underline{Mo Zhou}, Vishal M. Patel,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Enhancing_Adversarial_Robustness_for_Deep_Metric_Learning_CVPR_2022_paper.html}{[PDF]}
-\href{https://arxiv.org/abs/2203.01439}{[arXiv]}
+\publinks{
+\href{https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Enhancing_Adversarial_Robustness_for_Deep_Metric_Learning_CVPR_2022_paper.html}{\faFilePdf}
+\href{https://arxiv.org/abs/2203.01439}{\iconarxiv}
 \href{https://github.com/cdluminate/robdml}{\faGithub}
 }
 \textit{``Enhancing Adversarial Robustness for Deep Metric Learning,''}
 IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2022.
 
 \item \label{pub:advorder}\underline{Mo Zhou},
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openaccess.thecvf.com/content/ICCV2021/html/Zhou_Practical_Relative_Order_Attack_in_Deep_Ranking_ICCV_2021_paper.html}{[PDF]}
-\href{https://arxiv.org/abs/2103.05248}{[arXiv]}
+\publinks{
+\href{https://openaccess.thecvf.com/content/ICCV2021/html/Zhou_Practical_Relative_Order_Attack_in_Deep_Ranking_ICCV_2021_paper.html}{\faFilePdf}
+\href{https://arxiv.org/abs/2103.05248}{\iconarxiv}
 \href{https://github.com/cdluminate/advorder}{\faGithub}
 }
 Le Wang, Zhenxing Niu, Qilin Zhang, Yinghui Xu, Nanning Zheng, Gang Hua,
@@ -333,9 +337,9 @@ Le Wang, Zhenxing Niu, Qilin Zhang, Yinghui Xu, Nanning Zheng, Gang Hua,
 in Proc. IEEE International Conf. on Computer Vision (ICCV), 2021.
 
 \item Liushuai Shi, Le Wang,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openaccess.thecvf.com/content/CVPR2021/html/Shi_SGCN_Sparse_Graph_Convolution_Network_for_Pedestrian_Trajectory_Prediction_CVPR_2021_paper.html}{[PDF]}
-\href{https://arxiv.org/abs/2104.01528}{[arXiv]}
+\publinks{
+\href{https://openaccess.thecvf.com/content/CVPR2021/html/Shi_SGCN_Sparse_Graph_Convolution_Network_for_Pedestrian_Trajectory_Prediction_CVPR_2021_paper.html}{\faFilePdf}
+\href{https://arxiv.org/abs/2104.01528}{\iconarxiv}
 \href{https://github.com/shuaishiliu/SGCN}{\faGithub}
 }
 Chengjiang Long, Sanping Zhou, \underline{Mo Zhou}, Zhenxing Niu, Gang Hua,
@@ -343,9 +347,9 @@ Chengjiang Long, Sanping Zhou, \underline{Mo Zhou}, Zhenxing Niu, Gang Hua,
 In Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2021.
 
 \item \label{pub:advrank}\underline{Mo Zhou},
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://link.springer.com/chapter/10.1007/978-3-030-58568-6_46}{[PDF]}
-\href{https://arxiv.org/abs/2002.11293}{[arXiv]}
+\publinks{
+\href{https://link.springer.com/chapter/10.1007/978-3-030-58568-6_46}{\faFilePdf}
+\href{https://arxiv.org/abs/2002.11293}{\iconarxiv}
 \href{https://cdluminate.github.io/advrank/}{\faGithub}
 }
 Zhenxing Niu, Le Wang, Qilin Zhang, Gang Hua,
@@ -353,9 +357,9 @@ Zhenxing Niu, Le Wang, Qilin Zhang, Gang Hua,
 in Proc. European Conf. on Computer Vision (ECCV), 2020.
 
 \item \label{pub:ladder}\underline{Mo Zhou},
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://ojs.aaai.org//index.php/AAAI/article/view/7006}{[PDF]}
-\href{https://arxiv.org/abs/1911.07528}{[arXiv]}
+\publinks{
+\href{https://ojs.aaai.org//index.php/AAAI/article/view/7006}{\faFilePdf}
+\href{https://arxiv.org/abs/1911.07528}{\iconarxiv}
 \href{https://github.com/cdluminate/ladderloss}{\faGithub}
 }
 Zhenxing Niu, Le Wang, Zhanning Gao, Qilin Zhang, Gang Hua,
@@ -363,17 +367,17 @@ Zhenxing Niu, Le Wang, Zhanning Gao, Qilin Zhang, Gang Hua,
 in Proc. AAAI Conf. on Artificial Intelligence (AAAI), 2020.
 
 \item Zhenxing Niu,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openaccess.thecvf.com/content_iccv_2017/html/Niu_Hierarchical_Multimodal_LSTM_ICCV_2017_paper.html}{[PDF]}
+\publinks{
+\href{https://openaccess.thecvf.com/content_iccv_2017/html/Niu_Hierarchical_Multimodal_LSTM_ICCV_2017_paper.html}{\faFilePdf}
 }
 \underline{Mo Zhou}, Le Wang, Xinbo Gao, Gang Hua,
 \textit{``Hierarchical Multimodal LSTM for Dense Visual-Semantic Embedding,''}
 in Proc. IEEE International Conf. on Computer Vision (ICCV), 2017.
 
 \item Zhenxing Niu,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://openaccess.thecvf.com/content_cvpr_2016/html/Niu_Ordinal_Regression_With_CVPR_2016_paper.html}{[PDF]}
-\href{https://afad-dataset.github.io/}{[Dataset]}
+\publinks{
+\href{https://openaccess.thecvf.com/content_cvpr_2016/html/Niu_Ordinal_Regression_With_CVPR_2016_paper.html}{\faFilePdf}
+\href{https://afad-dataset.github.io/}{\faDatabase}
 }
 \underline{Mo Zhou}, Le Wang, Xinbo Gao, Gang Hua.
 \textit{``Ordinal Regression with Multiple Output CNN for Age Estimation,''}
@@ -390,8 +394,8 @@ in Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2016.
 %2025, Under Review.
 
 \item Yu Zeng$^*$, \underline{Mo Zhou}$^*$, Yuan Xue, Vishal M. Patel,
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://arxiv.org/abs/2305.16310}{[arXiv]}
+\publinks{
+\href{https://arxiv.org/abs/2305.16310}{\iconarxiv}
 \href{https://github.com/zengxianyu/genwm}{\faGithub}
 }
 \textit{``Securing Deep Generative Models with Universal Adversarial Signature,''},
@@ -444,16 +448,16 @@ in Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR), 2016.
 \item Organizer of International Workshop and Competition
     \begin{itemize}[noitemsep, leftmargin=*]
         \item[$\circ$] Erasing the Invisible: A Stress-Test Challenge for Image Watermarks \hfill NeurIPS 2024
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://erasinginvisible.github.io}{[Website]}
+\publinks{
+\href{https://erasinginvisible.github.io}{\iconlink}
 }
         \item[$\circ$] $4$th Workshop of Adversarial Machine Learning on Computer Vision \hfill CVPR 2024
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://cvpr24-advml.github.io}{[Website]}
+\publinks{
+\href{https://cvpr24-advml.github.io}{\iconlink}
 }
         \item[$\circ$] $4$th Workshop on Adversarial Robustness In the Real World \hfill ICCV  2023
-\reversemarginpar\marginpar{\hspace{-9.5em}
-\href{https://iccv23-arow.github.io/}{[Website]}
+\publinks{
+\href{https://iccv23-arow.github.io/}{\iconlink}
 }
     \end{itemize}
 \item Volunteer in Free and Open-Source Software Communities
